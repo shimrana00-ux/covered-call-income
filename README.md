@@ -1,17 +1,22 @@
 # Covered Call Income Analyzer
 
-A free, browser-based financial analysis tool built as part of the **Eleanor Ridge** independent product portfolio.
+**Free standalone covered-call income calculator** by [Eleanor Ridge](https://github.com/shimrana00-ux).
 
-## Live application
+Estimate premium income, upside cap, and yield from writing covered calls against shares you own.
 
-https://eleanor-ridge-strategies-engine.base44.app/portfolio/extra-apps/covered-call-income/
+**Live tool:** [https://shimrana00-ux.github.io/covered-call-income/](https://shimrana00-ux.github.io/covered-call-income/)
 
-## Use
+## Features
+- Premium income and yield estimates
+- Upside cap visualization
+- Clean modern interface
+- 100% client-side
 
-Open `index.html` in a modern browser. Inputs and calculations run locally in the browser. Review the on-page assumptions and educational limitations before interpreting outputs.
+## Disclaimer
+For educational purposes only. This is not financial advice. Covered calls cap upside and still leave you exposed to downside. Options involve risk of loss. Past or illustrative results do not predict future outcomes.
 
-## Access
+## License
+MIT — see [LICENSE](LICENSE)
 
-- No subscription or paywall.
-- No brokerage connection or trade execution.
-- Source repository: https://github.com/shimrana00-ux/covered-call-income
+---
+Part of the [Eleanor Ridge](https://github.com/shimrana00-ux) free tools suite.
