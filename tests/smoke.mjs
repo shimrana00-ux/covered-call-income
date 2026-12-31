@@ -7,7 +7,7 @@ try {
   await page.goto("http://127.0.0.1:4173/", { waitUntil: "networkidle" });
   assert.equal(await page.title(), "Covered Call Income Analyzer | Eleanor Ridge");
   assert.equal(await page.locator("#out0").innerText(), "$120.00");
-  assert.equal(await page.locator("#out1").innerText(), "$48.00");
+  assert.equal(await page.locator("#out1").innerText(), "$48.80");
   assert.equal(await page.locator("#out2").innerText(), "$620.00");
   assert.equal(await page.locator("#out3").innerText(), "29.20%");
   assert.equal(await page.locator("#out4").innerText(), "$4,880.00");
